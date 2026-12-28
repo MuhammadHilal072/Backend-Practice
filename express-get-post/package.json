@@ -1,13 +1,19 @@
 {
-  "name": "backends",
+  "name": "express-get-post",
   "version": "1.0.0",
-  "description": "",
+  "description": "Express practice app handling GET and POST requests on /register, reading req.query and req.body.",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node index.js"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": [
+    "nodejs",
+    "express",
+    "get",
+    "post",
+    "backend-practice"
+  ],
+  "author": "Muhammad Hilal",
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {

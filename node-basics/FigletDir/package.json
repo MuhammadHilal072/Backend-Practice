@@ -1,4 +1,20 @@
 {
+  "name": "figlet-dir",
+  "version": "1.0.0",
+  "description": "Node.js practice using the figlet package to print ASCII art text.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "nodejs",
+    "figlet",
+    "npm",
+    "backend-practice"
+  ],
+  "author": "Muhammad Hilal",
+  "license": "ISC",
+  "type": "commonjs",
   "dependencies": {
     "figlet": "^1.11.4"
   }

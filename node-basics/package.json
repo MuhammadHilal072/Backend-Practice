@@ -1,17 +1,20 @@
 {
-  "name": "backend",
+  "name": "node-basics",
   "version": "1.0.0",
-  "description": "",
+  "description": "Node.js basics practice: modules, process.argv, and npm packages (random-words).",
+  "main": "script.js",
+  "keywords": [
+    "nodejs",
+    "modules",
+    "commonjs",
+    "es-modules",
+    "backend-practice"
+  ],
+  "author": "Muhammad Hilal",
   "license": "ISC",
-  "author": "Hilal",
   "type": "module",
-  "main": "math.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
   "dependencies": {
     "express": "^5.2.1",
     "random-words": "^2.0.1"
-  },
-  "keywords": []
+  }
 }
