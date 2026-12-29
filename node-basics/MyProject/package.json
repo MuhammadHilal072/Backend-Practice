@@ -1,14 +1,17 @@
 {
-  "name": "myproject",
+  "name": "my-project",
   "version": "1.0.0",
-  "description": "This is my first project ",
-  "license": "ISC",
+  "description": "First npm package practice project using figlet and give-me-a-joke.",
+  "keywords": [
+    "nodejs",
+    "figlet",
+    "give-me-a-joke",
+    "npm",
+    "backend-practice"
+  ],
   "author": "Muhammad Hilal",
+  "license": "ISC",
   "type": "commonjs",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
   "dependencies": {
     "figlet": "^1.11.4",
     "give-me-a-joke": "^0.5.1"
